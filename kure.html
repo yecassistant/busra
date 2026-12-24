@@ -82,11 +82,18 @@ button:focus-visible{outline:2px solid #ffc987;outline-offset:3px}
 #not.var{opacity:1;visibility:visible;transform:translate(-50%,-50%) rotate(-1.1deg)}
 #not p{margin:0 0 11px;font:700 1.56rem/1.16 Caveat,"Bradley Hand",cursive}
 #not .im{margin:2px 0 18px;text-align:right;color:#c2405c}
-#not div{display:flex;gap:8px}
+#not .dg{display:flex;gap:8px}
 #not button{flex:1;min-height:48px;border-radius:11px;font-weight:700;font-size:.96rem;background:#33283f;color:#fdf7ea}
 #not button.i{background:none;color:#33283f;box-shadow:inset 0 0 0 1.5px rgba(51,40,63,.35)}
+#ipucu{position:fixed;left:0;top:0;z-index:4;display:none}
+.kure #ipucu{display:block}
+.nk.ip i{left:22px;top:22px;width:8px;height:8px;background:#fffaf0;box-shadow:0 0 12px 3px rgba(255,235,200,.7);animation:pir 7s ease-in-out infinite;opacity:0}
+.nk.ip:nth-child(2) i{animation-delay:1.6s}.nk.ip:nth-child(3) i{animation-delay:3.3s}.nk.ip:nth-child(4) i{animation-delay:4.9s}
+@keyframes pir{0%,16%,100%{opacity:0;transform:scale(.4)}8%{opacity:.85;transform:scale(1)}}
+.nk.ip.tm i{animation:none}
 #pes{display:none;position:fixed;inset:0;z-index:20;flex-direction:column;align-items:center;justify-content:center;gap:18px;text-align:center;padding:30px;background:#070a1c;line-height:1.5}
 .pes #pes{display:flex}
+.alt button{white-space:nowrap}@media (max-width:350px){.alt{gap:6px}.alt button{padding:0 11px;font-size:.88rem}}
 @media (min-width:700px){#yazi p{font-size:1.6rem}}
 @media (max-height:640px){#not p{font-size:1.32rem;margin-bottom:8px}}
 @media (prefers-reduced-motion:reduce){.nk i{animation:none}#not,.bant{transition:opacity .3s}}
@@ -97,22 +104,20 @@ button:focus-visible{outline:2px solid #ffc987;outline-offset:3px}
 <div id="perde"></div><div class="bant u"></div><div class="bant a"></div>
 <div id="isaret"></div>
 <div id="yazi" aria-live="polite"></div>
-<div id="baslik"><b>Son çıkan ışığı kapatmış</b><span>İkimizden biri işte, uzatmayalım.</span></div>
+<div id="baslik"><b>Son çıkan ışığı kapatmış</b><span>ikimizden biri acaba kimmm</span></div>
 <div id="sayac" role="img"></div>
 <div class="ust"><button type="button" id="gec">Geç</button><button type="button" id="ses" aria-label="Ses" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 18V6L7.500 9.500z"/><path class="d" d="M15.500 9a4.200 4.200 0 0 1 0 6M18.300 6.500a8 8 0 0 1 0 11"/><path class="x" d="M16 9.500l5 5M21 9.500l-5 5"/></svg></button></div>
-<section class="giris"><h1>Bir dakikan var mı?</h1><p id="girAlt">Telefonun sesini aç, öyle daha güzel.</p><button type="button" class="ana" id="basla" disabled>Hazırlanıyor…</button><button type="button" class="sonra" id="sonra">Sonra bakarım</button></section>
+<section class="giris"><h1>Bir dakikan var mı? :)</h1><p id="girAlt">Telefonun sesini aç, öyle daha güzel.</p><button type="button" class="ana" id="basla" disabled>Hazırlanıyor…</button><button type="button" class="sonra" id="sonra">Sonra :(</button></section>
+<div id="ipucu"></div>
 <nav class="alt"><button type="button" id="bTekrar">Filmi izle</button><button type="button" id="bNot">Not</button><button type="button" id="bSalla">Salla</button><button type="button" class="d" id="bMenu">Oyunlar</button></nav>
 <article id="not">
-  <p>Kimse kızmadı, onu baştan söyleyeyim.</p>
-  <p>Kedi biraz trip attı ama o mamaya bakar.</p>
-  <p>Her gün uğramana gerek yok, ben de bir süredir uğramıyordum. Sadece burası unutulup gitsin istemedim.</p>
-  <p>Işıkları açık bıraktım. Canın isterse yerini biliyorsun :)</p>
+  <div id="notYazi"><p>seninle bir şeyler yapmayı özledim, onu hatırlatayım dedim :)</p><p>bu aslında içinde 2-3 tane bulmaca olan bir video, cevaplarını 2. buluşmada elden teslim ederim :)))</p></div>
   <p class="im">Nunu</p>
-  <div><button type="button" class="i" id="notKapat">Küreye bak</button><button type="button" id="notMenu">Oyunlara geç</button></div>
+  <div class="dg"><button type="button" class="i" id="notKapat">Küreye bak</button><button type="button" id="notMenu">Oyunlara geç</button></div>
 </article>
 <div id="pes"><span>Bu telefon 3D sahneyi açamadı.</span><a class="ana" style="display:flex;align-items:center;text-decoration:none" href="oyunlar.html">Oyunlara geç</a></div>
-<script src="deneme.js?v=1023a"></script>
-<script src="hesap.js?v=1023a"></script>
-<script>(window.Hesap ? Hesap.oyun : function (l) { (function s(i) { if (i >= l.length) return; var e = document.createElement("script"); e.src = l[i]; e.onload = e.onerror = function () { s(i + 1); }; document.body.appendChild(e); })(0); })(["lib/three.min.js?v=149", "kure-ses.js?v=1023a", "kure-model.js?v=1023a", "kure.js?v=1023a"]);</script>
+<script src="deneme.js?v=1023d"></script>
+<script src="hesap.js?v=1023d"></script>
+<script>(window.Hesap ? Hesap.oyun : function (l) { (function s(i) { if (i >= l.length) return; var e = document.createElement("script"); e.src = l[i]; e.onload = e.onerror = function () { s(i + 1); }; document.body.appendChild(e); })(0); })(["lib/three.min.js?v=149", "kure-ses.js?v=1023d", "kure-model.js?v=1023d", "kure.js?v=1023d"]);</script>
 </body>
 </html>
