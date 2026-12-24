@@ -23,7 +23,7 @@
     sef_best: "max", sef_oda: "new", fatih_best: "max", jl_best: "max", jl_max: "max", jl_sbest: "max", jl_zbest: "max",
     fark2_best: "min", fark2_done: "flag", fark2_state: "new", fark3_best: "min", fark3_done: "flag", fark3_state: "new", fark1_intro: "flag",
     stb_best: "max", stb_oyun: "max", yk_best: "max", yk_seviye: "max",
-    gk_start: "min", gk_stat: "new", gk_help: "flag", qg_last: "new"
+    gk_start: "min", gk_stat: "new", gk_help: "flag", kr_isik: "flag", kr_gor: "flag", qg_last: "new"
   };
   function kural(k) { return K[k] || (k.indexOf("gk_d") === 0 ? "new" : null); }   /* gk_d2026-10-19: o günün kelime kaydı */
 

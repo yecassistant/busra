@@ -144,7 +144,7 @@ body[data-page="tablo"],body[data-page="tablo"] *{overflow-anchor:none}
 </main>
 
 <script src="app.js?v=1022h"></script>
-<script src="hesap.js?v=1022m"></script>
+<script src="hesap.js?v=1023a"></script>
 <script src="deneme.js?v=1022m"></script>
 <script>
 (function () {
@@ -191,6 +191,7 @@ body[data-page="tablo"],body[data-page="tablo"] *{overflow-anchor:none}
   function ekIn2(ad) { var m = String(ad).toLowerCase().match(/[aeıioöuü](?![\s\S]*[aeıioöuü])/), v = m ? m[0] : "a", h = /[aı]/.test(v) ? "ı" : /[ou]/.test(v) ? "u" : /[öü]/.test(v) ? "ü" : "i"; return ad + "'" + (/[aeıioöuü]$/i.test(ad) ? "n" : "") + h + "n"; }
   function metin(e, ad) {
     var o = e.o, k = e.k, v = num(e.v);
+    if (o === "kure") return ad + " mahallenin ışıklarını yaktı 💡";
     if (o === "hesap") return ad + " hesabına bağlandı, ilerlemesi yüklendi.";
     if (o === "ok" && k === "bolum") { var L = Math.floor(v / 10), y = v % 10; return ad + " Eros'un Oku'nda " + L + ". bölümü " + (y >= 3 ? "kusursuz geçti " : "geçti ") + yildiz(y); }
     if (o === "kelime" && k === "bolum") return ad + " Kelime Bahçesi'nde " + v + ". bölümü bitirdi.";
