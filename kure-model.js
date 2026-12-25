@@ -391,8 +391,8 @@ window.KureModel = function (THREE) {
       g = new THREE.ExtrudeGeometry(dik(7.3, 3.3, 0.55), { depth: 0.02, bevelEnabled: true, bevelThickness: 0.02, bevelSize: 0.03, bevelSegments: 2, curveSegments: 10 }); g.rotateX(-Math.PI / 2); g.translate(0, 0.85, 0); E(g, M(0, 0, 0), 0xf9b4cb, -0.5);
       E(kutu(0.2, 0.2, 0.85, 0.08), M(4.17, 0.43, -0.9), 0x6a5a66); E(kutu(0.75, 0.34, 1.0, 0.12), M(4.6, 0.43, 0.75), 0xfffaf2, -0.4); E(sil(0.17, 0.17, 0.5, 12), M(5.15, 0.43, 0.75, 0, 1, 1, 1, 0, Math.PI / 2), 0xe9e2d8);
     });
-    var pm = M(-8.0, Z, 16.0, 0.26), kb = [new V(5.3, 0.43, 0.75), new V(6.3, 0.34, 0.55), new V(7.0, 0.18, -0.9), new V(6.2, 0.16, -2.8), new V(4.4, 0.16, -3.6), new V(3.4, 0.2, -5.2), new V(4.0, 0.42, -7.0)].map(function (v) { return v.applyMatrix4(pm); }); E(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(kb), 60, 0.15, 10), M(0, 0, 0), 0xfffaf2, -0.3);
-    return { geo: Y.geo(), Z: Z, par: par };
+    var pm = M(-8.0, Z, 16.0, 0.26), kb = [new V(5.3, 0.43, 0.75), new V(6.3, 0.34, 0.55), new V(7.0, 0.18, -0.9), new V(6.2, 0.16, -2.8), new V(4.4, 0.16, -3.6), new V(3.4, 0.2, -5.2), new V(4.0, 0.42, -7.0)].map(function (v) { return v.applyMatrix4(pm); }); yeni("kablo", 0, 0, 0, 0, function () { E(new THREE.TubeGeometry(new THREE.CatmullRomCurve3(kb), 60, 0.15, 10), M(0, 0, 0), 0xfffaf2, -0.3); });
+    return { geo: Y.geo(), Z: Z, par: par, kb: kb };
   }
   return { mahalle: mahalle, kedi: kedi, yunus: yunus, masa: masa, bardak: bardak, paket: paket, parilti: parilti, fener: fener, KAT: KAT, M: M };
 };
